@@ -4,9 +4,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Banner-NoBg.png?">
   <img alt="IELogo" width="700">
   </picture>
-  <h3>
-   Building audio software and modular C++ solutions
-  </h3>
 </div>
 
 ---

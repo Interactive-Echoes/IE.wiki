@@ -21,7 +21,12 @@
 
 ### File Naming Convention
 
-The file name must match the name of the primary/most important class or struct contained within it. For example, if the file contains class `IEClass`, the files must be named `IEClass.h` and `IEClass.cpp`. Any auxiliary types defined in the same file (helper classes, enums, or support structures) should be considered secondary and not influence the file name. This naming convention ensures clear organization and makes it easy to locate the main class definition within your codebase. Even if a file contains multiple classes or types, only the most significant one should determine the file name.
+The file name must match the name of the primary/most important class or struct contained within it.  
+
+For example, if the file contains class `IEClass`, the files must be named `IEClass.h` and `IEClass.cpp`.  
+Any auxiliary types defined in the same file (helper classes, enums, or support structures) should be considered secondary and not influence the file name.  
+
+This naming convention ensures clear organization and makes it easy to locate the main class definition within your codebase. Even if a file contains multiple classes or types, only the most significant one should determine the file name.
 
 Example:
 ```cpp

@@ -15,8 +15,7 @@
   - Examples: `IELog`, `IERenderer`
 - **Functions**: PascalCase
   - Examples: `Initialize()`, `GetPlayerName()`
-- **Variables**:
-  - Public/Protected: PascalCase
+- **Variables**: PascalCase
   - Private members: PascalCase with `m_` prefix
   - Examples: `Count`, `m_CacheSize`
 

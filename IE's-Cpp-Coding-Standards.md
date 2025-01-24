@@ -26,8 +26,6 @@ The file name must match the name of the primary/most important class or struct 
 For example, if the file contains class `IEClass`, the files must be named `IEClass.h` and `IEClass.cpp`.  
 Any auxiliary types defined in the same file (helper classes, enums, or support structures) should be considered secondary and not influence the file name.  
 
-This naming convention ensures clear organization and makes it easy to locate the main class definition within your codebase. Even if a file contains multiple classes or types, only the most significant one should determine the file name.
-
 Example:
 ```cpp
 // IEClass.h
@@ -200,12 +198,11 @@ private:
 ### Implementation File (.cpp) Organization
 
 #### Function Definition Order
-- Function definitions in the .cpp file must match the declaration order in the header file
-- This maintains consistency and makes code navigation easier
-- Includes special member functions, followed by public, protected, and private functions
+Function definitions in the .cpp file must match the declaration order in the header file.
 
 #### Constructor Initializer Lists
-Constructor initializer lists with multiple initializers must place each initializer on a separate line with a single level of indentation. The colon remains on the same line as the constructor declaration, and each initializer is indented once. This style improves readability when dealing with multiple member initializations.
+Constructor initializer lists with multiple initializers must place each initializer on a separate line with a single level of indentation.  
+The colon remains on the same line as the constructor declaration, and each initializer is indented once.
 
 Example:
 ```cpp
@@ -237,7 +234,6 @@ IEClass::IEClass(float Value, int32 Count) :
 ## Cache Line Awareness and Memory Alignment
 
 ### Cache Line Organization
-* Standard cache line size is 64 bytes on most modern CPUs
 * Group frequently accessed members together to minimize cache misses
 * Order member variables by size **(largest to smallest)** to minimize padding
 * Consider using alignas() for critical structures

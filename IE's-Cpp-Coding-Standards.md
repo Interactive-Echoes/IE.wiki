@@ -14,7 +14,7 @@
 - **Types (classes, structs, enums)**: PascalCase
   - Examples: `IELog`, `IERenderer`
 - **Functions**: PascalCase
-  - Examples: `Initialize()`, `GetPlayerName()`
+  - Examples: `Initialize()`, `GetName()`
 - **Variables**: PascalCase
   - Private members: PascalCase with `m_` prefix
   - Examples: `Count`, `m_CacheSize`
@@ -66,12 +66,6 @@ IEClass::Func(float Value)
     // ...
 }
 
-// If statement
-if (IsValid())
-{
-    DoSomething();
-}
-
 // Lambda
 auto lambda = [this]()
 {
@@ -105,10 +99,10 @@ else
 Classes and structs should be organized in the following order:
 
 1. **Nested Types**
+    - Type aliases (using/typedef)
     - Nested enums
     - Nested structs/classes
-    - Type aliases (using/typedef)
-
+    
 2. **Special Member Functions**
     - Constructor(s)
     - Destructor
@@ -160,7 +154,7 @@ public:
     }
     ~IEClass();
     
-    IEExampleClass(const IEClass& Other);
+    IEClass(const IEClass& Other);
     IEClass& operator=(const IEClass& Other);
     
     bool operator==(const IEClass& Other) const;

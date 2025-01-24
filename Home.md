@@ -15,7 +15,7 @@ Welcome to the Interactive Echoes Wiki, the central hub for everything related t
 
 If you're new to the team or contributing for the first time, here are some key pages to help you hit the ground running:  
 
-- **[Coding Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-C---Coding-Standards):** Learn about the strict guidelines we follow to ensure high-quality, readable, and maintainable C++ code across all projects.  
+- **[Coding Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards):** Learn about the strict guidelines we follow to ensure high-quality, readable, and maintainable C++ code across all projects.  
 - **[Development Guidelines](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines):** Explore our development process, including licensing, build practices, and project structure.  
 
   

@@ -9,7 +9,7 @@
 <h1 align="center">IE's Development Guidelines</h1>
 
 ## License Compliance
-All projects use the GPL-2.0-only license. The license can be identified using the [SPDX License Identifier](https://spdx.org/licenses/GPL-2.0-only.html) provided by the Linux Foundation.
+All IE projects use the GPL-2.0-only license. The license can be identified using the [SPDX License Identifier](https://spdx.org/licenses/GPL-2.0-only.html) provided by the Linux Foundation.
 
 ### License Notice and Author Attribution
 
@@ -28,10 +28,10 @@ If the file already has a license notice, any contributors must append their nam
 ```
 
 ## Build System
-All our projects use CMake as the standard build system for their build schemes.
+All IE projects use CMake as the standard build system for their build schemes.
 
 ## Project Structure 
-We follow established project structure standards, with separate structures for apps and libraries.
+IE repos follow established project structure standards, with separate structures for apps and libraries.
 
 ## Coding Standards
-Interactive Echoes projects adhere to a unified coding standard. For detailed guidelines, refer to [IE's C++ Coding Standard](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards).
+IE projects adhere to a unified C++ coding standard. For detailed guidelines, refer to [IE's C++ Coding Standard](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards).

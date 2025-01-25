@@ -7,18 +7,17 @@
 </div>
 
 ---
-<h1 align="center">Welcome to the IE Wiki</h1>
+<h1 align="center">IE Wiki</h1>
 
-Welcome to the Interactive Echoes Wiki, the central hub for everything related to the development, maintenance, and contribution to our projects.  
+Welcome to the Interactive Echoes Wiki, the central hub for information related to the development, maintenance, and contribution to IE projects.  
 
 ## Getting Started  
 
-If you're new to the team or contributing for the first time, here are some key pages to help you hit the ground running:  
+For new members or first-time contributors, the following pages provide essential information:  
 
-- **[Coding Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards):** Learn about the strict guidelines we follow to ensure high-quality, readable, and maintainable C++ code across all projects.  
-- **[Development Guidelines](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines):** Explore our development process, including licensing, build practices, and project structure.  
+- **[Coding Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards):** The C++ coding standard used across all IE projects.  
+- **[Development Guidelines](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines):** Information on the development process, including licensing, build practices, and project structure.  
 
-  
-## Contributions 
+## Contributions  
 
-We welcome contributions to both the projects and this Wiki. If you spot areas that need clarification or improvement, feel free to propose edits or add helpful information.  
+Contributions to both the projects and this Wiki are encouraged. If any areas require clarification or improvement, edits or additions can be proposed.

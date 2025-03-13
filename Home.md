@@ -13,10 +13,7 @@ Welcome to the Interactive Echoes Wiki, the central hub for information related 
 
 ## Getting Started  
 
-For new members or first-time contributors, the following pages provide essential information:  
-
-- **[Coding Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards):** The C++ coding standard used across all IE projects.  
-- **[Development Guidelines](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines):** Information on the development process, including licensing, build practices, and project structure.  
+New members and first-time contributors can find essential information about our development process, including licensing, build practices, and project structure, in the **[Development Guidelines Page](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines)**. 
 
 ## Contributions  
 

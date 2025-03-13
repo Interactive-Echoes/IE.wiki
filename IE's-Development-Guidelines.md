@@ -13,7 +13,7 @@ All IE projects use the GPL-2.0-only license. The license can be identified usin
 
 ### License Notice and Author Attribution
 
-Each file in the codebase must include a license notice at the top to ensure compliance with legal and organizational standards. The license notice should contain the SPDX identifier and the copyright information in the following format:  
+Each file in the codebase must include a license notice at the top. The license notice should contain the SPDX identifier and the copyright information in the following format:  
 
 ```cpp
 // SPDX-License-Identifier: GPL-2.0-only  
@@ -28,10 +28,10 @@ If the file already has a license notice, any contributors must append their nam
 ```
 
 ## Build System
-All IE projects use CMake as the standard build system for their build schemes.
+All IE projects use CMake as the standard meta-build system for their build schemes.
 
 ## Project Structure 
-IE repos follow established project structure standards, with separate structures for apps and libraries.
+IE repos follow established project structure standards, with separate structures for apps and libraries. Refer to [IE's Project Structure Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-Project-Structure-Standards).
 
 ## Coding Standards
-IE projects adhere to a unified C++ coding standard. For detailed guidelines, refer to [IE's C++ Coding Standard](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards).
+IE projects adhere to a unified C++ coding standards. Refer to [IE's C++ Coding Standards](https://github.com/Interactive-Echoes/IE/wiki/IE's-Cpp-Coding-Standards).

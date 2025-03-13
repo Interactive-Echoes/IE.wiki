@@ -13,7 +13,7 @@ Welcome to the Interactive Echoes Wiki, the central hub for information related 
 
 ## Getting Started  
 
-New members and first-time contributors can find essential information about our development process, including licensing, build practices, and project structure, in the **[Development Guidelines Page](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines)**. 
+New members and first-time contributors can find essential information about our development process, including licensing, build practices, coding standards and project structure, in the **[Development Guidelines Page](https://github.com/Interactive-Echoes/IE/wiki/IE's-Development-Guidelines)**. 
 
 ## Contributions  
 
